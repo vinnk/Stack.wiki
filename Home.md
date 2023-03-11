@@ -15,3 +15,7 @@ Disadvantages
 
 1. No random access
 2. Memory management problem
+
+Types:
+
+1. Monotonic: increasing or decreasing
